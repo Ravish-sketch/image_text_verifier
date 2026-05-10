@@ -23,7 +23,7 @@ This project verifies whether a user-provided description matches an uploaded im
 
 # 🖼️ Demo Preview
 
-![Demo Screenshot](screenshots/image01.png)
+![Demo Screenshot](screenshots/image01.jpg)
 
 ---
 
